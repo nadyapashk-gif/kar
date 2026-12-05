@@ -1,0 +1,36 @@
+// --- СЕКЦИЯ АВТОМАТИЗАЦИИ ---
+.automation
+  &__grid
+    display grid
+    grid-template-columns 1.2fr 0.8fr 
+    gap 40px
+    align-items center
+
+  &__content
+    .btn-primary1 
+      display inline-block
+      margin-top 20px
+
+  &__image
+    .placeholder-img
+      width 514px 
+      img 
+        width 100%
+        display block
+
+// --- КНОПКА ---
+.btn-primary1
+  display inline-block
+  background-color $bg-teal
+  color $text-main
+  padding 8px 20px
+  border 1px solid $bg-teal
+  border-radius 0px
+  font-size 20px
+  text-align center
+  cursor pointer
+  transition all 0.3s ease
+  
+  &:hover
+    background-color transparent
+    color $bg-teal

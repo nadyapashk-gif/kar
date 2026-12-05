@@ -1,0 +1,48 @@
+@import '_vars'
+
+// --- СЕКЦИИ ---
+.container
+  padding 40px 0
+  border-bottom 3px solid $bg-teal
+
+  &__grid
+    display grid
+    grid-template-columns 1fr 1fr
+    gap 40px
+
+    // Вертикальная линия в блоке "Аудит"
+    &--with-line
+      .audit__left
+        border-right 3px solid $bg-teal
+        padding-right 40px
+
+// --- БЛОК С ИКОНКАМИ (Аудит) ---
+.feature-item
+  display flex
+  gap 15px
+  margin-bottom 25px
+
+  &__icon
+    flex-shrink 0
+    width 50px
+    height 50px
+    border-radius 25%
+    background-color $bg-teal
+    color $text-main
+    display flex
+    align-items center
+    justify-content center
+    font-weight bold
+    font-size 30px
+
+  &__title
+    font-size 30px
+    font-weight 400
+    margin-bottom 20px
+    align-self center
+
+  &__text
+    font-size 20px
+    color $text-main
+    line-height 1.4
+    

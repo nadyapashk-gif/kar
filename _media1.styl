@@ -1,0 +1,286 @@
+@import '_vars'
+
+@media (min-width 769px) and (max-width 1200px)
+  // Шапка
+  .header
+    padding 15px
+    &__nav
+      position static
+      display flex
+      flex-direction row
+      width auto
+      border none
+      background-color transparent
+
+    .nav-link 
+      border none
+      padding 0 15px
+      font-size 15px
+      
+      &:hover
+        color $bg-teal
+
+    .lang-switcher__current  
+      font-size 20px
+
+  .burger
+    display none // Скрываем бургер на ПК
+
+  .hero
+    padding 20px 0 40px
+
+    &__top
+      flex-direction column
+      margin-bottom 20px
+      
+    &__content
+      max-width 100%
+      text-align center
+      margin-bottom 20px
+      
+    &__subtitle
+      font-size 20px
+      
+    &__title
+      font-size 25px
+      
+    &__image
+      max-width 400px
+      display flex
+      justify-content center
+      img 
+        width 100%
+        
+    .btn-primary
+      padding 10px 15px
+      font-size 17px
+
+  // --- О КОМПАНИИ ---
+  .about
+    padding 30px 0
+    
+    .section-title
+      font-size 25px
+
+    &__wrapper
+      flex-direction column
+      align-items center
+      
+    &__text
+      text-align center 
+      margin 0
+      width 100%
+
+      p
+        font-size 17px 
+        span
+          display block
+          color $bg-teal 
+      
+    &__grid
+      width 100%
+      display grid
+      grid-template-columns 1fr 1fr 
+      gap 30px
+      
+    &__item
+      width 100%
+      font-size 17px
+
+  // --- КОМАНДА И КАРТОЧКИ ---
+  .team
+    &__title
+      text-align center
+      color $text-main
+      font-size 32px
+      margin-bottom 30px
+      font-weight 500
+      
+    &__wrapper
+      grid-template-columns 1fr
+      padding 10px
+      gap 10px
+
+  .card
+    display flex
+    border 2px solid $bg-teal 
+    overflow hidden
+    
+    &__info
+      flex 1
+      padding 20px 15px
+      display flex
+      flex-direction column
+      
+    &__name
+      font-size 30px
+      font-weight 500
+      margin 0 0 5px 0
+      line-height 1.2
+      
+    &__role
+      font-size 20px
+      line-height 1.3
+      margin-bottom 15px
+      display block
+      
+    &__desc
+      line-height 1.4
+      margin 0 0 20px 0
+      flex-grow 1 
+      
+    &__contact
+      font-size 20px
+      text-decoration none
+      display block
+      margin-bottom 5px
+      
+      &:last-child
+        margin-bottom 0
+        font-size 17px
+      
+    &__photo
+      width 40%
+      flex-shrink 0
+      position relative
+      
+      .placeholder-img
+        width 100%
+        height 100%
+        
+        img
+          width 100%
+          height 100%
+          object-fit cover
+          object-position center top 
+
+  .about-text, .hero__content
+    max-width 500px 
+
+  // Услуги
+  .container
+    margin 30px 50px
+    border-bottom 1px solid $bg-teal
+  .title-main
+    font-size 30px
+  .title-sub
+    font-size 25px
+  .text-desc, .feature-item__text
+    font-size 14px
+  .feature-item__title
+    font-size 25px
+  .list-custom li
+    font-size 25px
+    
+  // Оборудование
+  .container1
+    margin 0 20px
+  
+  .section-title
+    text-align center
+    justify-self center
+  .equipment-section
+    .equipment-list li
+      font-size 25px
+  .gas-piston-text, .steam-generator-text
+    font-size 14px
+    
+  // Опрос
+  .survey-main-title 
+    font-size 45px
+    padding 0 10px
+  .survey-box
+    width 90%
+    padding 30px
+    &__title
+      font-size 30px
+      margin-bottom 40px
+  .custom-dropdown__text
+    font-size 10px
+  .btn-next
+    font-size 25px    
+  .form-label
+    font-size 25px
+  .custom-dropdown__trigger, .custom-dropdown__option
+    font-size 25px
+    
+  // Подвал
+  .footer
+    display grid
+    grid-template-columns 0.8fr 1fr
+    grid-template-rows auto auto auto auto auto
+    column-gap 40px
+    row-gap 15px
+    align-items center
+    background-color $bg-dark
+    width 100%
+    box-sizing border-box
+
+    .footer__col__phones,
+    .footer__col__mail,
+    .footer__col__addresses
+      display contents
+
+    .logo-img
+      grid-column 1
+      grid-row 1
+      justify-self center
+      margin-bottom 10px
+      max-width 350px
+      img
+        width 100%
+
+    .socials
+      grid-column 2
+      grid-row 1
+      justify-self end
+      margin-right 10px
+      gap 10px
+      .social-btn img
+        width 55px
+        height 55px
+
+    .footer__col__phones
+      a:nth-child(1)
+        grid-column 1
+        grid-row 2
+        justify-self end
+        text-align right
+      a:nth-child(2)
+        grid-column 1
+        grid-row 4
+        justify-self end
+        text-align right
+
+    .footer__col__mail
+      a:nth-child(1)
+        grid-column 1
+        grid-row 3
+        justify-self end
+        text-align right
+      a:nth-child(2)
+        grid-column 1
+        grid-row 5
+        justify-self end
+        text-align right
+
+    .footer__col__addresses
+      a:nth-child(1)
+        grid-column 2
+        grid-row 2 / 4
+        justify-self start
+        align-self center
+      a:nth-child(2)
+        grid-column 2
+        grid-row 4 / 6
+        justify-self start
+        align-self center
+
+    .contact-link
+      font-size 20px
+      line-height 1.4
+      color $text-main
+      text-decoration none
+      font-family $font-family
+      display block
+      white-space normal

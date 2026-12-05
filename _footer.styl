@@ -1,0 +1,61 @@
+@import '_vars'
+
+.footer
+  display flex
+  align-items center
+  justify-content space-between 
+  padding 40px 20px 0 0
+
+  .logo-img
+    margin-right 40px 
+    
+    img
+      display block
+      max-width 307px 
+      height auto
+
+  .socials
+    display flex
+    gap 15px
+    margin-right 65px
+    
+    .social-btn
+      display flex
+      justify-content center
+      align-items center
+      border-radius 50%
+      transition background-color 0.3s ease, transform 0.2s ease
+      
+      img
+        max-width 60px
+        height 60px
+        object-fit contain
+        transition opacity 0.3s ease
+        
+        // Обращаемся ко второй картинке напрямую через & (вместо img:nth-child)
+        &:nth-child(2)
+          display none
+        
+      &:hover
+        img:nth-child(1)
+          display none
+        img:nth-child(2)
+          display block
+
+  
+  &__col__addresses,
+  &__col__phones,
+  &__col__mail
+    display flex
+    flex-direction column 
+    gap 75px 
+    margin-left 20px 
+    
+    .contact-link
+      color $text-main
+      text-decoration none
+      font-size 20px
+      transition color 0.3s ease
+      
+      &:hover
+        color $bg-teal

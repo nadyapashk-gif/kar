@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OEM Energy Solutions</title>
+  <link rel="stylesheet" href="stylus/dist/style.css">
+</head>
+<body>
+<header class="header">
+    <a href="#" class="header__logo">
+      <div class="logo-img"><img alt="logo" src="img/logo.png"></div>
+    </a>
+      
+    <nav class="header__nav">
+      <a href="Untitled-1.html" class="nav-link">Главная</a>
+      <a href="services.html" class="nav-link">Услуги</a>
+      <a href="equipment.html" class="nav-link">Оборудование</a>
+      <a href="#footer" class="nav-link">Контакты</a>
+    </nav>
+
+
+    <div class="lang-switcher" id="langSwitcher">
+      <div class="lang-switcher__toggle" id="langToggle">
+        <div class="lang-switcher__icon">
+          <img src="img/lang.png" alt="Язык">
+        </div>
+        <span class="lang-switcher__current">Русский</span>
+    
+        <div class="lang-switcher__arrow">
+          <img src="img/white_strel.png" alt="Открыть">
+        </div>
+        <div class="lang-switcher__block">
+          <img src="img/strel.png" alt="Открыть">
+        </div>
+      </div>
+      <ul class="lang-switcher__dropdown" id="langDropdown">
+        <li class="lang-switcher__item" data-lang="ru">Русский</li>
+        <li class="lang-switcher__item" data-lang="en">English</li>
+      </ul>
+  </div>
+  <div class="burger" id="burgerBtn">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+</header>
+
+  <main class="survey-section">
+    <!-- Главный заголовок -->
+    <h1 class="survey-main-title">Заполните наш краткий технический опрос прямо сейчас</h1>
+
+    <!-- Рамка с опросом -->
+    <div class="survey-box">
+      <h2 class="survey-box__title">Краткий технический опрос</h2>
+
+      <form action="#" class="survey-form">
+        <div class="form-group">
+          <label class="form-label">Сфера деятельности:</label>
+        </div>  
+          <!-- Кастомный селект (визуальная заглушка) -->
+          <div class="custom-dropdown" id="surveyDropdown">
+      <div class="custom-dropdown__trigger" id="dropdownTrigger">
+        <span class="custom-dropdown__text">выберите сферу деятельности</span>
+        <img class="custom-dropdown__arrow" src="img/Vector 2.png" alt="Стрелка">
+      </div>
+      <ul class="custom-dropdown__menu">
+        <li class="custom-dropdown__option">Легкая промышленность</li>
+        <li class="custom-dropdown__option">Сельское хозяйство</li>
+        <li class="custom-dropdown__option">Химическая промышленность</li>
+        <li class="custom-dropdown__option">Тяжелая промышленность</li>
+      </ul>
+    </div>
+
+        <!-- Кнопка "Следующий" -->
+        <div class="form-actions">
+          <button type="button" class="btn-next">следующий</button>
+        </div>
+    
+</main>
+
+  <footer class="footer" id="footer">
+      <div class="logo-img"><img src="img/logofut.png" alt="logo2"></div> 
+      <div class="socials">
+        <a href="#" class="social-btn"><img src="img/ин.png" alt="in">
+          <img src="img/in2.png" alt="in">
+        </a>
+        <a href="#" class="social-btn"><img src="img/телеграм.png" alt="telega">
+        <img src="img/telega2.png" alt="telega">
+        </a>
+        <a href="#" class="social-btn"><img src="img/watsapp.png" alt="watsapp">
+          <img src="img/wat2.png" alt="watsapp">
+        </a>
+      </div>
+      <div class="footer__col__addresses">
+        <a href="#" class="contact-link">Минск, ул. Тиражная 150, офис 509-510, 220040</a>
+        <a href="#" class="contact-link">Алматы, Пр. Достык 180, БЦ "Koktem Towers", офис 15, 050051</a>
+      </div>
+      <div class="footer__col__phones">
+        <a href="tel:+375445149415" class="contact-link">+375-44-265-99-65</a>
+        <a href="tel:+77078569436" class="contact-link">+7-707-856-94-36</a>
+      </div>
+      <div class="footer__col__mail">
+        <a href="mailto:oem.engineering@mail.ru" class="contact-link">oem.engineering@mail.ru</a>
+        <a href="mailto:oem.engineering@eng.kz" class="contact-link">oem.engineering@eng.kz</a>
+      </div>
+    </footer>
+
+
+
+
+  <script src="js/burger.js"></script>
+  <script src="js/язык.js"></script>
+  <script src="js/form.js"></script>
+</body>
+</html>

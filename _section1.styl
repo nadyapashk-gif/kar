@@ -1,0 +1,38 @@
+@import '_vars'
+
+// Section 1
+.equipment
+    &-section
+        margin-bottom 80px
+
+    &-content
+        display flex
+        align-items center
+        justify-content space-between
+
+    &-image
+        width 45%
+        img
+            width 100%
+            display block
+
+    &-list
+        width 50%
+        list-style none
+        padding 0
+        margin 0 
+
+        li
+            position relative
+            padding-left 43px
+            margin-bottom 50px
+            font-size 30px
+            color $text-main
+
+            &::before
+                content '-'
+                position absolute
+                left 0
+                top 0
+                color $bg-teal
+                font-weight bold

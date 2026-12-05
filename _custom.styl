@@ -1,0 +1,57 @@
+.custom-dropdown
+  position relative
+  width 100%
+  user-select none 
+
+  &__trigger
+
+    display flex
+    padding 12px 20px 
+    justify-content space-between
+    align-items center
+    background-color $bg-teal 
+    color $text-main
+    height 53px
+    font-size 30px
+    cursor pointer
+    transition background-color 0.3s ease
+
+  &__arrow
+    transition transform 0.3s ease
+
+  &__menu
+    position absolute
+    top 100% 
+    left 0
+    width 100%
+    background-color $bg-teal
+    list-style none
+    padding 0
+    margin 0
+    z-index 100
+    display none 
+
+
+  &__option
+    padding 12px 20px
+    color $text-main
+    font-size 30px
+    cursor pointer
+    border-bottom 1px solid rgba(0, 0, 0, 0.2) // Тонкая темная линия между пунктами
+    transition background-color 0.2s ease, color 0.2s ease
+
+    &:last-child
+      border-bottom none 
+
+
+    &:hover
+      background-color $bg-dark 
+      color $text-main
+
+
+  &.is-open
+    .custom-dropdown__menu
+      display block 
+    
+    .custom-dropdown__arrow
+      transform rotate(180deg)
