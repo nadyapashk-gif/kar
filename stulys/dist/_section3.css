@@ -1,0 +1,27 @@
+.steam-generator-section {
+  margin-bottom: 40px;
+}
+.steam-generator-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.steam-generator-image {
+  width: 35%;
+}
+.steam-generator-image img {
+  width: 100%;
+  display: block;
+}
+.steam-generator-text {
+  width: 60%;
+  font-size: 20px;
+  line-height: 1.6;
+  color: #fff;
+}
+.steam-generator-text p {
+  margin: 0;
+}
+.steam-generator-text p br {
+  margin-bottom: 10px;
+}

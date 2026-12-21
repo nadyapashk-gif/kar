@@ -1,0 +1,41 @@
+.container {
+  padding: 40px 0;
+  border-bottom: 1px solid $border-color;
+}
+.container__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+.container__grid--with-line .audit__left {
+  border-right: 1px solid $border-color;
+  padding-right: 40px;
+}
+.feature-item {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+.feature-item__icon {
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-color: $accent-teal;
+  color: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 14px;
+}
+.feature-item__title {
+  font-size: 16px;
+  font-weight: 400;
+  margin-bottom: 5px;
+}
+.feature-item__text {
+  font-size: 13px;
+  color: $text-muted;
+  line-height: 1.4;
+}

@@ -1,0 +1,20 @@
+.list-custom {
+  list-style-type: none;
+}
+.list-custom--dash li::before {
+  content: '-';
+  background: transparent;
+  color: $bg-teal;
+  font-size: 30px;
+}
+.list-custom li {
+  position: relative;
+  margin-bottom: 10px;
+  font-size: 30px;
+  color: $text-main;
+}
+.list-custom li::before {
+  content: '-';
+  padding-right: 5px;
+  color: $bg-teal;
+}
