@@ -1,0 +1,70 @@
+@import '_vars'
+
+.card
+  display flex
+  min-height 280px
+  border-radius 4px
+  overflow hidden
+  
+  &__info
+    max-width 55%
+    padding 10px 20px
+    display flex
+    flex-direction column
+    justify-content space-between
+    
+  &__name
+    font-size 30px
+    margin-bottom 0px
+    
+  &__role
+    font-size 12px
+    opacity 0.7
+    margin-bottom 37px
+    display block
+    
+  &__desc
+    font-size 12px
+    line-height 1.4
+    margin-bottom 37px
+    opacity 0.9
+    
+  &__contact
+    font-size 20px
+    display block
+    margin-bottom 5px
+    justify-self end
+    
+    &:hover
+      text-decoration underline
+      
+  &__photo
+    max-width 45%
+    position relative
+    
+    .placeholder-img
+      border-top-left-radius 100px
+      border-bottom-left-radius 100px
+
+  
+  &--dark
+    background-color $bg-dark
+    color $text-main
+    
+  &--teal
+    background-color $bg-teal
+    color $text-main
+    
+    // ^[0] означает "вернуться на уровень выше" к родителю .card
+    ^[0]__contact:hover
+      color #000
+      
+  &--reverse
+    flex-direction row-reverse
+    
+    // Обращаемся к .card__photo внутри базового .card
+    ^[0]__photo .placeholder-img
+      border-top-left-radius 0
+      border-bottom-left-radius 0
+      border-top-right-radius 100px
+      border-bottom-right-radius 100px
