@@ -1,0 +1,95 @@
+@media (max-width: 768px) {
+  .container1 {
+    margin: 0 auto;
+    padding: 20px 10px;
+  }
+  .section-title {
+    text-align: center;
+    font-size: 20px;
+    line-height: 1.2;
+    margin-bottom: 25px;
+  }
+  .equipment-section {
+    margin-bottom: 40px;
+  }
+  .equipment-section .equipment-content {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .equipment-section .equipment-image {
+    width: 45%;
+  }
+  .equipment-section .equipment-image img {
+    width: 100%;
+    display: block;
+  }
+  .equipment-section .equipment-list {
+    width: 52%;
+  }
+  .equipment-section .equipment-list li {
+    font-size: 14px;
+    line-height: 1.3;
+    margin-bottom: 18px;
+    padding-left: 18px;
+  }
+  .equipment-section .equipment-list li::before {
+    font-size: 14px;
+    left: 0;
+    top: 0;
+  }
+  .gas-piston-section {
+    margin-bottom: 40px;
+  }
+  .gas-piston-section .gas-piston-content {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .gas-piston-section .gas-piston-text {
+    width: 45%;
+    font-size: 10px;
+    line-height: 1.3;
+    text-align: left;
+  }
+  .gas-piston-section .gas-piston-text p {
+    margin: 0;
+  }
+  .gas-piston-section .gas-piston-image {
+    width: 52%;
+  }
+  .gas-piston-section .gas-piston-image img {
+    width: 100%;
+    display: block;
+  }
+  .steam-generator-section {
+    margin-bottom: 30px;
+  }
+  .steam-generator-section .steam-generator-content {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .steam-generator-section .steam-generator-image {
+    width: 35%;
+  }
+  .steam-generator-section .steam-generator-image img {
+    width: 100%;
+    display: block;
+  }
+  .steam-generator-section .steam-generator-text {
+    width: 60%;
+    font-size: 10px;
+    line-height: 1.3;
+    text-align: left;
+  }
+  .steam-generator-section .steam-generator-text p {
+    margin: 0;
+  }
+}

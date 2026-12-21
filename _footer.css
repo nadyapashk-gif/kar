@@ -1,0 +1,62 @@
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 40px 20px 0 0;
+}
+.footer .logo-img {
+  margin-right: 40px;
+}
+.footer .logo-img img {
+  display: block;
+  max-width: 307px;
+  height: auto;
+}
+.footer .socials {
+  display: flex;
+  gap: 15px;
+  margin-right: 65px;
+}
+.footer .socials .social-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+.footer .socials .social-btn img {
+  max-width: 60px;
+  height: 60px;
+  object-fit: contain;
+  transition: opacity 0.3s ease;
+}
+.footer .socials .social-btn img:nth-child(2) {
+  display: none;
+}
+.footer .socials .social-btn:hover img:nth-child(1) {
+  display: none;
+}
+.footer .socials .social-btn:hover img:nth-child(2) {
+  display: block;
+}
+.footer__col__addresses,
+.footer__col__phones,
+.footer__col__mail {
+  display: flex;
+  flex-direction: column;
+  gap: 75px;
+  margin-left: 20px;
+}
+.footer__col__addresses .contact-link,
+.footer__col__phones .contact-link,
+.footer__col__mail .contact-link {
+  color: #fff;
+  text-decoration: none;
+  font-size: 20px;
+  transition: color 0.3s ease;
+}
+.footer__col__addresses .contact-link:hover,
+.footer__col__phones .contact-link:hover,
+.footer__col__mail .contact-link:hover {
+  color: #1cbaba;
+}
