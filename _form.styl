@@ -5,21 +5,21 @@
   flex-direction column
 
   // Вложенные элементы формы
-  .form-group
-    margin-bottom 20px
+  .form
+    &-group
+      margin-bottom 20px
 
-  .form-label
-    display block
-    font-size 30px
-    color $text-main
-    margin-bottom 15px
+    &-label
+      display block
+      font-size 15px
+      color $text-main
+      margin-bottom 15px
 
-  .form-actions
-    display flex
-    justify-content flex-end 
-    margin-top 20px
+    &-actions
+      display flex
+      justify-content flex-end
+      margin-top 20px
 
-  // Если .custom-select находится внутри формы, он тоже вкладывается сюда
   .custom-select
     display flex
     justify-content space-between

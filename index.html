@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OEM Energy Solutions</title>
+  <link rel="stylesheet" href="stylus/dist/style.css">
+</head>
+<body>
+    <!-- ШАПКА -->
+  <header class="header">
+    <a href="#" class="header__logo">
+      <div class="logo-img"><img alt="logo" src="img/logo.png"></div>
+    </a>
+      
+    <nav class="header__nav">
+      <a href="Untitled-1.html" class="nav-link">Главная</a>
+      <a href="services.html" class="nav-link">Услуги</a>
+      <a href="equipment.html" class="nav-link">Оборудование</a>
+      <a href="#footer" class="nav-link">Контакты</a>
+    </nav>
+
+
+    <div class="lang-switcher" id="langSwitcher">
+      <div class="lang-switcher__toggle" id="langToggle">
+        <div class="lang-switcher__icon">
+          <img src="img/lang.png" alt="Язык">
+        </div>
+        <span class="lang-switcher__current">Русский</span>
+    
+        <div class="lang-switcher__arrow">
+          <img src="img/white_strel.png" alt="Открыть">
+        </div>
+        <div class="lang-switcher__block">
+          <img src="img/strel.png" alt="Открыть">
+        </div>
+      </div>
+      <ul class="lang-switcher__dropdown" id="langDropdown">
+        <li class="lang-switcher__item" data-lang="ru">Русский</li>
+        <li class="lang-switcher__item" data-lang="en">English</li>
+      </ul>
+  </div>
+
+  <div class="burger" id="burgerBtn">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+</header>
+
+    <section class="container hero">
+      <div class="hero__top">
+        <div class="hero__content">
+          <span class="hero__subtitle">Создай свое решение</span>
+          <h1 class="hero__title">OEM-Engineering:<br>Инновационные решения для энергоэффективного будущего</h1>
+        </div>
+        <div class="hero__image">
+          <img alt="bilding" src="img/bilding.png">
+        </div>
+      </div>
+      <div class="hero__niz">
+        <div class="hero__btn">
+          <a href="survey.html" class="btn-primary hero__btn">Воплощаем вашу идею в<br>реальность</a>
+        </div>
+      </div>  
+    </section>
+
+    <!-- О КОМПАНИИ -->
+    <section class="container about">
+      <h2 class="section-title">О компании</h2>
+      <div class="about__wrapper">
+        <div class="about__text">
+          <p><span>OEM Engineering–</span>  команда высококвалифицированных специалистов, предлагающих передовые инженерные решения, энерготехнологические аудиты, математическое моделирование технологических систем и имитационное моделирование бизнес-процессов.</p>
+        </div>
+        <div class="about__grid">
+          <div class="about__item">
+            <div class="about__icon"><img src="img/audit.png" alt="audit"></div>
+            <span>Энерготехнологический<br>аудит</span>
+          </div>
+          <div class="about__item">
+            <div class="about__icon"><img src="img/model.png" alt="model"></div>
+            <span>Имитационное<br>моделирование</span>
+          </div>
+          <div class="about__item">
+            <div class="about__icon"><img src="img/proect.png" alt="proect"></div>
+            <span>BIM - Проектирование</span>
+          </div>
+          <div class="about__item">
+            <div class="about__icon"><img src="img/oborud.png" alt="oborud"></div>
+            <span>Поставка<br>оборудования</span>
+          </div>
+          <div class="about__item">
+            <div class="about__icon"><img src="img/avto.png" alt="avto"></div>
+            <span>Система<br>автоматизации</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- КОМАНДА -->
+    <section class="container team">
+      <h2 class="team__title">Команда</h2>
+      <div class="team__wrapper">
+        
+        <!-- (слева верхняя) -->
+        <div class="card card--dark">
+          <div class="card__info">
+            <h3 class="card__name">Евгений Иванчиков</h3>
+            <span class="card__role">CEO OEM Engineering</span>
+            <p class="card__desc">Образование: БНТУ, Промышленная теплоэнергетика и теплотехника, инженер-энергетик, магистр наук.БГУ, магистратура бизнес-администрирования, MBA.</p>
+            <a href="mailto:oem.engineering@mail.ru" class="card__contact">oem.engineering@mail.ru</a>
+          </div>
+          <div class="card__photo"><div class="placeholder-img person"><img src="img/evgeni.png" alt="evgeni"></div></div>
+        </div>
+
+        <!-- ( справа верхняя) -->
+        <div class="card card--teal card--reverse">
+          <div class="card__info">
+            <h3 class="card__name">Алина Алейникова</h3>
+            <span class="card__role">Соучредитель, зам. директора по продажам</span>
+            <p class="card__desc">Образование: БНТУ, Энергосберегающие технологии и энергетический менеджмент, инженер-энергоменеджер.</p>
+            <a href="tel:+375445149415" class="card__contact">+375-44-514-94-15</a>
+            <a href="mailto:alina.aley@gmail.com" class="card__contact">alina.aley@gmail.com</a>
+          </div>
+          <div class="card__photo"><div class="placeholder-img person"><img src="img/alina.png" alt="alina"></div></div>
+        </div>
+
+        <!-- ( слева нижняя) -->
+        <div class="card card--teal">
+          <div class="card__info">
+            <h3 class="card__name">Иван Пашков</h3>
+            <span class="card__role">Руководитель отдела проектирования</span>
+            <p class="card__desc">бразование: БНТУ, Промышленная теплоэнергетика и теплотехника, инженер-энергетик</p>
+            <a href="mailto:ivan.paskov@gmail.com" class="card__contact">ivan.paskov@gmail.com</a>
+          </div>
+          <div class="card__photo"><div class="placeholder-img person"><img src="img/ivan.png" alt="ivan"></div></div>
+        </div>
+
+        <!-- (справа нижняя) -->
+        <div class="card card--dark card--reverse">
+          <div class="card__info">
+            <h3 class="card__name">Евгения Бондарь</h3>
+            <span class="card__role">Генеральный директор OEM Инжиниринг Груп</span>
+            <p class="card__desc">Образование: СПбПУ, Котло- и реакторостроение, инженер-энергетик.</p>
+            <a href="mailto:evgenia.bondar@mail.ru" class="card__contact">evgenia.bondar@mail.ru</a>
+          </div>
+          <div class="card__photo"><div class="placeholder-img person"><img src="img/evgeniya.png" alt="evgeniya"></div></div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ПОДВАЛ -->
+    <footer class="footer" id="footer">
+      <div class="logo-img"><img src="img/logofut.png" alt="logo2"></div> 
+      <div class="socials">
+        <a href="#" class="social-btn"><img src="img/ин.png" alt="in">
+          <img src="img/in2.png" alt="in">
+        </a>
+        <a href="#" class="social-btn"><img src="img/телеграм.png" alt="telega">
+        <img src="img/telega2.png" alt="telega">
+        </a>
+        <a href="#" class="social-btn"><img src="img/watsapp.png" alt="watsapp">
+          <img src="img/wat2.png" alt="watsapp">
+        </a>
+      </div>
+      <div class="footer__col__addresses">
+        <a href="#" class="contact-link">Минск, ул. Тиражная 150, офис 509-510, 220040</a>
+        <a href="#" class="contact-link">Алматы, Пр. Достык 180, БЦ "Koktem Towers", офис 15, 050051</a>
+      </div>
+      <div class="footer__col__phones">
+        <a href="tel:+375445149415" class="contact-link">+375-44-265-99-65</a>
+        <a href="tel:+77078569436" class="contact-link">+7-707-856-94-36</a>
+      </div>
+      <div class="footer__col__mail">
+        <a href="mailto:oem.engineering@mail.ru" class="contact-link">oem.engineering@mail.ru</a>
+        <a href="mailto:oem.engineering@eng.kz" class="contact-link">oem.engineering@eng.kz</a>
+      </div>
+    </footer>
+
+
+
+
+  <script src="js/burger.js"></script>
+  <script src="js/язык.js"></script>
+</body>
+</html>
