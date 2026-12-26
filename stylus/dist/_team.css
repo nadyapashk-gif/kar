@@ -1,5 +1,6 @@
 .team {
   padding: 40px 0 10px;
+  background-color: transparent;
 }
 .team__title {
   color: #1cbaba;
@@ -8,6 +9,7 @@
   margin-bottom: 30px;
 }
 .team__wrapper {
+  background-color: #fff;
   padding: 15px;
   display: grid;
   grid-template-columns: 1fr 1fr;

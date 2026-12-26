@@ -219,6 +219,7 @@ footer {
 }
 .team {
   padding: 40px 0 10px;
+  background-color: transparent;
 }
 .team__title {
   color: #1cbaba;
@@ -227,6 +228,7 @@ footer {
   margin-bottom: 30px;
 }
 .team__wrapper {
+  background-color: #fff;
   padding: 15px;
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -342,6 +344,7 @@ footer {
   min-height: 280px;
   border-radius: 4px;
   overflow: hidden;
+  background-color: #fff;
 }
 .card__info {
   max-width: 55%;
