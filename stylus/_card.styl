@@ -5,6 +5,8 @@
   min-height 280px
   border-radius 4px
   overflow hidden
+  background-color $text-main
+  
   
   &__info
     max-width 55%
@@ -29,14 +31,15 @@
     margin-bottom 37px
     opacity 0.9
     
-  &__contact
-    font-size 20px
-    display block
-    margin-bottom 5px
-    justify-self end
+    &__contact
+      font-size 20px
+      display block
+      margin-bottom 5px
+      justify-self end
     
-    &:hover
-      text-decoration underline
+      &:hover
+        text-decoration underline
+      
       
   &__photo
     max-width 45%
@@ -55,8 +58,7 @@
     background-color $bg-teal
     color $text-main
     
-    // ^[0] означает "вернуться на уровень выше" к родителю .card
-    ^[0]__contact:hover
+    .card__contact:hover
       color #000
       
   &--reverse
